@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Контакты — №5 Beauty Studio</title>
+<meta name="description" content="Запись в №5 Beauty Studio. Минск, ул. Северная, 12. Телефон, Telegram, Instagram." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contacts.html">
+<div id="header-slot"></div>
+
+<div class="page-hero">
+  <div class="container reveal">
+    <span class="eyebrow">Контакты</span>
+    <h1>Связь и запись</h1>
+    <p class="lead">Оставьте заявку — ответим в течение дня. Или напишите в Telegram / Instagram.</p>
+  </div>
+</div>
+
+<section class="section" id="zapis">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <dl class="contact-info">
+          <dt>Адрес</dt>
+          <dd>Минск, ул. Северная, 12</dd>
+          <dt>Телефон</dt>
+          <dd><a href="tel:+375290000000">+375 (29) 000-00-00</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:hello@no5.beauty">hello@no5.beauty</a></dd>
+          <dt>Часы работы</dt>
+          <dd>Пн–Сб 10:00–21:00<br />Вс 11:00–18:00</dd>
+        </dl>
+        <div class="socials">
+          <a href="#" class="js-social">Telegram</a>
+          <a href="#" class="js-social">Instagram</a>
+        </div>
+        <div class="map-embed">
+          <iframe title="Карта Минск" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=27.55%2C53.90%2C27.58%2C53.92&amp;layer=mapnik&amp;marker=53.91%2C27.565"></iframe>
+        </div>
+      </div>
+
+      <div class="form-card reveal">
+        <h3>Оставить заявку</h3>
+        <form id="bookingForm">
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" required placeholder="Как к вам обращаться" />
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" required placeholder="+375 __ ___-__-__" />
+          </div>
+          <div class="field">
+            <label for="service">Услуга</label>
+            <select id="service" name="service">
+              <option>Брови</option>
+              <option>Ресницы</option>
+              <option>Перманент</option>
+              <option>Косметология</option>
+              <option>Консультация</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="comment">Комментарий</label>
+            <textarea id="comment" name="comment" placeholder="Мастер, удобное время, пожелания"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary" style="width:100%">Отправить</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку данных для связи.</p>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <h4>Спасибо!</h4>
+          <p>Откроется почтовый клиент. Если нет — напишите на hello@no5.beauty</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-slot"></div>
+<script src="app.js"></script>
+</body>
+</html>

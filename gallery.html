@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Галерея — №5 Beauty Studio</title>
+<meta name="description" content="Работы студии №5: брови, ресницы, перманент, косметология." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="gallery.html">
+<div id="header-slot"></div>
+
+<div class="page-hero">
+  <div class="container reveal">
+    <span class="eyebrow">Галерея</span>
+    <h1>Работы студии</h1>
+    <p class="lead">Нажмите на работу — откроется описание, мастер, цена и запись.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="gallery-grid">
+      <a href="#" class="gallery-item reveal" data-work="w1">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="Пудровые брови" />
+        <span class="gallery-item__cap">Пудровые брови · Анна</span>
+      </a>
+      <a href="#" class="gallery-item reveal" data-work="w2">
+        <img src="https://images.unsplash.com/photo-1583001936816-f88c2f8b0f6f?auto=format&fit=crop&w=800&q=80" alt="Ресницы 2D" />
+        <span class="gallery-item__cap">Ресницы 2D · Мария</span>
+      </a>
+      <a href="#" class="gallery-item reveal" data-work="w3">
+        <img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?auto=format&fit=crop&w=800&q=80" alt="Архитектура бровей" />
+        <span class="gallery-item__cap">Архитектура · Анна</span>
+      </a>
+      <a href="#" class="gallery-item reveal" data-work="w4">
+        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&q=80" alt="Nude губы" />
+        <span class="gallery-item__cap">Nude blush · Анна</span>
+      </a>
+      <a href="#" class="gallery-item reveal" data-work="w5">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Уход" />
+        <span class="gallery-item__cap">Уход «Сияние» · Елена</span>
+      </a>
+      <a href="#" class="gallery-item reveal" data-work="w6">
+        <img src="https://images.unsplash.com/photo-1515688594390-b649826b6160?auto=format&fit=crop&w=800&q=80" alt="Classic ресницы" />
+        <span class="gallery-item__cap">Classic · Мария</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container reveal">
+    <span class="eyebrow">Запись</span>
+    <h2>Хотите такой же результат?</h2>
+    <p>Запишитесь к мастеру — подберём протокол под вас.</p>
+    <div class="cta-band__actions">
+      <a href="contacts.html#zapis" class="btn btn--light">Записаться</a>
+      <a href="price.html" class="btn btn--ghost" style="border-color:rgba(255,255,255,.3);color:#faf8f5">Прайс</a>
+    </div>
+  </div>
+</section>
+
+<!-- Work modal -->
+<div class="modal-overlay" id="workModal" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button type="button" class="modal__close" aria-label="Закрыть">×</button>
+    <div class="modal__media"><img src="" alt="" /></div>
+    <div class="modal__body">
+      <span class="eyebrow">Работа</span>
+      <h2 class="modal-title"></h2>
+      <div class="modal__meta">
+        <span class="modal-master"></span><br />
+        <span class="modal-price"></span>
+      </div>
+      <p class="modal-desc"></p>
+      <div class="related">
+        <h4>Похожие услуги</h4>
+        <div class="related-links"></div>
+      </div>
+      <div class="modal__actions">
+        <a href="contacts.html#zapis" class="btn btn--primary modal-book">Записаться</a>
+        <a href="price.html" class="btn btn--ghost">Весь прайс</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-slot"></div>
+<script src="app.js"></script>
+</body>
+</html>
